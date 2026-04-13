@@ -22,7 +22,7 @@ A full-stack log analysis application with FastAPI backend and React frontend.
 1. Clone the repository and navigate to the project root:
 
 ```bash
-cd /home/yash/Desktop/CSFIRST-AI
+cd /CSFIRST-AI
 ```
 
 2. Start the application using Docker Compose:
